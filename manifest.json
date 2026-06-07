@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "LinkedIn Post Quick Actions",
+  "short_name": "LI Actions",
+  "description": "Adds quick Follow/Unfollow and Save/Unsave buttons next to Send on LinkedIn posts.",
+  "version": "1.0.9",
+  "homepage_url": "https://github.com/vpn28/linkedin-post-quick-actions",
+  "minimum_chrome_version": "105",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.linkedin.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
